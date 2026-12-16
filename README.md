@@ -10,6 +10,8 @@ A webcam shooting gallery for English IV *Hamlet* review. Your real hand, seen b
 | **Matching (id 39)** | **Passage (id 65)** |
 | ![Matching question](docs/q39.png) | ![Passage question](docs/q65.png) |
 
+**Play online:** https://contactordorma-cmyk.github.io/hamlet-blaster/ (Chrome or Edge; allow the camera, or play with the mouse).
+
 ## Run it
 
 ```bash
@@ -133,5 +135,7 @@ src/game/Game.ts            the game loop that ties it all together
 src/audio/*                 Web Audio sound effects (synthesized, no audio files)
 tests/*                     unit tests
 ```
+
+Every push to `main` is tested, built and published to GitHub Pages by `.github/workflows/deploy.yml`.
 
 Debug shortcut: `http://localhost:5173/?q=68,39,65` starts a mouse-mode study run with just those question ids (add `&mode=arcade` or `&mode=test`).
