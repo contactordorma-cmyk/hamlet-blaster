@@ -136,6 +136,6 @@ src/audio/*                 Web Audio sound effects (synthesized, no audio files
 tests/*                     unit tests
 ```
 
-Every push to `main` is tested, built and published to GitHub Pages by `.github/workflows/deploy.yml`.
+Every push to `main` is tested, built and published to the `gh-pages` branch (which GitHub Pages serves) by `.github/workflows/deploy.yml`.
 
 Debug shortcut: `http://localhost:5173/?q=68,39,65` starts a mouse-mode study run with just those question ids (add `&mode=arcade` or `&mode=test`).
